@@ -84,3 +84,34 @@
 #         setpos(x*k,y*k)
 #         dot(5, 'red')
 # exitonclick()
+
+
+# from turtle import *
+# tracer(0)
+# screensize(1500,1500)
+
+# k=50
+# lt(90)
+
+# pd()
+# rt(60)
+# fd(4*k)
+# rt(120)
+# for _ in range (4):
+#     fd(3*k)
+#     rt(240)
+#     fd(3*k)
+#     rt(120)
+# fd(4*k)
+# rt(90)
+# fd(8*(3**0.5)*k)
+# rt(90)
+# fd(8*k)
+
+# pu()
+
+# for x in range (-20,20+1):
+#     for y in range (-20,20+1):
+#         setpos(x*k,y*k)
+#         dot(3, 'red')
+# exitonclick()

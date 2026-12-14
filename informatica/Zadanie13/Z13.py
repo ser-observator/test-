@@ -41,3 +41,21 @@
 #         count += 1
 
 # print(count)
+
+
+# import ipaddress
+
+# def ip_to_int(ip: str) -> int:
+#      return int(ipaddress.IPv4Address(ip))
+
+# ip1='20.24.110.42'
+# ip2='20.24.96.0'    
+# a=ip_to_int(ip1)
+# b=ip_to_int(ip2)
+# x = a^b
+# if x==0:
+#     k_min=0
+# else:
+#     lowest_set_bit_pos = (b & -b).bit_length() - 1   # позиция младшей единицы
+#     k_min = 32 - lowest_set_bit_pos
+# print(f"k_min = {k_min}")

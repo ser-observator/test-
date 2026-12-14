@@ -119,6 +119,16 @@
 
 
 #https://education.yandex.ru/ege/inf/training/8/task/3?examTaskId=7e0b4dbb-b87d-4f1a-80e3-fdf2a1a50a3e&examTaskNumber=8&solveLinked=true&categoryId=ed62f12f-ceed-4bde-a9f4-a7418677f2fa&categoryId=cb6e105f-1d6a-43fb-8a80-51dd775a3188&from=main
-from itertools import product
-k=0
-for i in product('')
+# from itertools import product
+# k=0
+# for i in product('')
+
+# s = "АЕКПТЧ"
+
+# def rank(w):
+#     n = 0
+#     for c in w:
+#         n = n * 6 + s.index(c)
+#     return n + 1
+
+# print(rank("ПЕЧАТКА") - rank("АПТЕЧКА") - 1)

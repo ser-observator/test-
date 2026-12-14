@@ -21,11 +21,40 @@
 # print(A(N))
 
 
-def system(N):
-    result=''
-    while N>0:
-        result= str(N%4) + result
-        N //=4
-    return 
-print(system(N=2))
+# def system(N):
+#     result=''
+#     while N>0:
+#         result= str(N%4) + result
+#         N //=4
+#     return 
+# print(system(N=2))
     
+    
+# def N_5(N):
+#     N_5=N
+#     R_5=''
+#     while N_5>0:
+#         R_5=str(N_5%5)+R_5
+#         N_5 //=5
+#     return R_5
+    
+# def algoritm(N):
+#     R_5=N_5(N)
+        
+#     if N%25==0:
+#         R_5=R_5[-3:] + R_5
+        
+#     else:
+#         R_5=R_5 + N_5(N%25)
+        
+#     R=int(R_5,5)
+    
+#     return R
+
+
+# for N in range(1,100000):
+#     if algoritm(N)>10000:
+#         print(N)
+#         break
+
+

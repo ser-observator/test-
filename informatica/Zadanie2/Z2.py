@@ -34,3 +34,46 @@
 #     F=0
 #     if int((x==(w or y)) or ((w <= z) and (y<=w)))==0:
 #         print (x, y, z, w, F)
+
+
+
+
+# from itertools import product
+# print('x y z F')
+# for x,y,z in product((0,1), repeat=3):
+#     F=int((z or y )<=(x==z))
+#     if F==0:
+#         print(x, y, z, F)
+#zxy
+
+
+
+# from itertools import product
+# print ("x y z w F")
+# for x,y,z,w in product((0,1), repeat=4):
+#     F=int((x or (not y)and not(x==z) and w))
+#     if F==1:
+#         print(x,y,z,w)
+
+
+# from itertools import product
+# print('x y z w F')
+# for x,y,z,w in product((0,1), repeat=4):
+#     F=int((x == (not y))<=((z <= (not w)) and (w<=y)))
+#     if F==0:
+#         print(x, y, z, w, F)
+
+
+# from itertools import product
+# print('x y z w F')
+# for x,y,z,w in product((0,1), repeat=4):
+#     F=int(not((y<=(x==w))and(z<=x)))
+#     if F==1:
+#         print(x,y,z,w)
+
+# from itertools import product
+# print('a b c d F')
+# for a,b,c,d in product((0,1), repeat=4):
+#     F=int((a<=b)and(b<=c)and(c<=d))
+#     if F==1:
+#         print(a,b,c,d,F)
