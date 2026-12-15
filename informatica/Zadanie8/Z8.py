@@ -132,3 +132,15 @@
 #     return n + 1
 
 # print(rank("ПЕЧАТКА") - rank("АПТЕЧКА") - 1)
+
+
+#смотри 1.png
+# from itertools import *
+# alf='АЕКНТЦ'
+# k=0
+# for x in product(alf, repeat=5):
+#     s=''.join(x)
+#     k +=1
+#     if s[0] not in 'АЕК' and s.count('Т') >= 1 and k%2 ==0:
+#         print(k)
+#         break
