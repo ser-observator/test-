@@ -58,3 +58,14 @@
 #         break
 
 
+def preob(N):
+    n_2=bin(N)[2:]
+    if N%2==0:
+        n_2 = '10' + n_2
+    else:
+        n_2= '1'+n_2+'01'
+    return int(n_2,2)
+for N in range (1,1000):
+    R=preob(N)
+    if R<30:
+        print(N)

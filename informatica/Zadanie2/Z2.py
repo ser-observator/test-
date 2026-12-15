@@ -77,3 +77,12 @@
 #     F=int((a<=b)and(b<=c)and(c<=d))
 #     if F==1:
 #         print(a,b,c,d,F)
+
+
+# from itertools import product
+# print('x y z w F')
+# for x,y,z,w in product((0,1),repeat=4):
+#     F=int((w==z)or(not(y<=w))or(not  x))
+#     if F==0:
+#         print(x,y,z,w,F)
+
