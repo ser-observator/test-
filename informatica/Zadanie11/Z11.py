@@ -34,3 +34,18 @@
 #print(otvet)
 
 
+#смотри 1.png
+# from math import *
+# for i in range (1,100):
+#    nom= i*157
+#    bayt= ceil(nom/8)
+#    if 12450*bayt <= 955*2**10:
+#        print(i)
+'''или'''
+# from math import *
+# for N in range (1,10000):
+#     i=ceil(log(N,2))
+#     nom= i*157
+#     bayt= ceil(nom/8)
+#     if 12450*bayt <= 955*2**10:
+#        print(N)
